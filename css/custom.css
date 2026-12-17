@@ -1,0 +1,106 @@
+:root {
+  --bs-body-bg: #f5f6f7;
+  --bs-body-color: #14232a;
+  --bs-link-color: #006f62;
+  --bs-link-hover-color: #00574c;
+  --bs-success-rgb: 0, 111, 98;
+}
+html {
+  scroll-padding-top: 90px;
+}
+main.container {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+  min-height: 70vh;
+}
+.shop-hero {
+  background: #142b31;
+  color: white;
+}
+.shop-hero img,
+.card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 4/3;
+}
+.kicker {
+  color: #82e2d3;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+.navbar-brand,
+.site-header__logo {
+  font-size: 1.75rem;
+  letter-spacing: -0.08em;
+  color: #14232a;
+  text-decoration: none;
+  font-weight: 900;
+}
+.navbar-brand span,
+.site-header__logo span {
+  color: #008b79;
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  border-bottom: 1px solid #dce1e4;
+}
+.card {
+  --bs-card-bg: #fff;
+  --bs-card-border-radius: 1rem;
+  overflow: hidden;
+}
+.btn-success {
+  --bs-btn-bg: #006f62;
+  --bs-btn-border-color: #006f62;
+  --bs-btn-hover-bg: #00574c;
+  --bs-btn-hover-border-color: #00574c;
+}
+.btn-outline-success {
+  --bs-btn-color: #006f62;
+  --bs-btn-border-color: #006f62;
+  --bs-btn-hover-bg: #006f62;
+  --bs-btn-hover-border-color: #006f62;
+}
+:focus-visible {
+  outline: 3px solid #006f62;
+  outline-offset: 3px;
+}
+.site-footer {
+  background: #e6ebeb;
+  padding: 2rem 0;
+  border-top: 1px solid #dce1e4;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.footer-inner > div:nth-child(2) {
+  display: grid;
+  gap: 0.5rem;
+}
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: -100px;
+  z-index: 2000;
+  padding: 1rem;
+  background: #fff;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+@media (max-width: 576px) {
+  .shop-hero .display-3 {
+    font-size: 2.4rem;
+  }
+  .footer-inner {
+    flex-direction: column;
+  }
+}
