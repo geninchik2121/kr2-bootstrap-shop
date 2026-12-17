@@ -1,9 +1,9 @@
 :root {
-  --bs-body-bg: #f5f6f7;
-  --bs-body-color: #14232a;
-  --bs-link-color: #006f62;
-  --bs-link-hover-color: #00574c;
-  --bs-success-rgb: 0, 111, 98;
+  --bs-body-bg: #f7f5f1;
+  --bs-body-color: #19243a;
+  --bs-link-color: #98460e;
+  --bs-link-hover-color: #783608;
+  --bs-success-rgb: 25, 115, 77;
 }
 html {
   scroll-padding-top: 90px;
@@ -14,8 +14,9 @@ main.container {
   min-height: 70vh;
 }
 .shop-hero {
-  background: #142b31;
+  background: linear-gradient(125deg, #16223a 5%, #303f65 100%);
   color: white;
+  box-shadow: 0 12px 30px #19274115;
 }
 .shop-hero img,
 .card img {
@@ -25,7 +26,7 @@ main.container {
   aspect-ratio: 4/3;
 }
 .kicker {
-  color: #82e2d3;
+  color: #ffce87;
   text-transform: uppercase;
   font-size: 0.8rem;
   letter-spacing: 0.1em;
@@ -33,47 +34,55 @@ main.container {
 }
 .navbar-brand,
 .site-header__logo {
-  font-size: 1.75rem;
-  letter-spacing: -0.08em;
-  color: #14232a;
+  font-size: 1.5rem;
+  letter-spacing: -0.045em;
+  color: #19243a;
   text-decoration: none;
   font-weight: 900;
 }
 .navbar-brand span,
 .site-header__logo span {
-  color: #008b79;
+  color: #be5d1b;
 }
 .site-header {
   position: sticky;
   top: 0;
   z-index: 1020;
-  border-bottom: 1px solid #dce1e4;
+  border-bottom: 1px solid #dedfe5;
+  box-shadow: 0 3px 14px #19274108;
 }
 .card {
   --bs-card-bg: #fff;
-  --bs-card-border-radius: 1rem;
+  --bs-card-border-radius: 1.125rem;
+  --bs-card-border-color: #dedfe5;
   overflow: hidden;
 }
 .btn-success {
-  --bs-btn-bg: #006f62;
-  --bs-btn-border-color: #006f62;
-  --bs-btn-hover-bg: #00574c;
-  --bs-btn-hover-border-color: #00574c;
+  --bs-btn-bg: #98460e;
+  --bs-btn-border-color: #98460e;
+  --bs-btn-hover-bg: #783608;
+  --bs-btn-hover-border-color: #783608;
+  --bs-btn-active-bg: #783608;
+  --bs-btn-active-border-color: #783608;
+  --bs-btn-focus-shadow-rgb: 152, 70, 14;
 }
 .btn-outline-success {
-  --bs-btn-color: #006f62;
-  --bs-btn-border-color: #006f62;
-  --bs-btn-hover-bg: #006f62;
-  --bs-btn-hover-border-color: #006f62;
+  --bs-btn-color: #98460e;
+  --bs-btn-border-color: #98460e;
+  --bs-btn-hover-bg: #98460e;
+  --bs-btn-hover-border-color: #98460e;
+  --bs-btn-active-bg: #783608;
+  --bs-btn-active-border-color: #783608;
+  --bs-btn-focus-shadow-rgb: 152, 70, 14;
 }
 :focus-visible {
-  outline: 3px solid #006f62;
+  outline: 3px solid #98460e;
   outline-offset: 3px;
 }
 .site-footer {
-  background: #e6ebeb;
+  background: #edeef3;
   padding: 2rem 0;
-  border-top: 1px solid #dce1e4;
+  border-top: 1px solid #dedfe5;
 }
 .footer-inner {
   display: flex;
@@ -104,3 +113,34 @@ main.container {
     flex-direction: column;
   }
 }
+
+/* Цвета и детали оформления donkedMouse. */
+.navbar .nav-link.active, .navbar .nav-link:hover {
+  color: #98460e;
+}
+.shop-hero .btn-light {
+  --bs-btn-color: #30200d;
+  --bs-btn-bg: #ffd18d;
+  --bs-btn-border-color: #ffd18d;
+  --bs-btn-hover-color: #30200d;
+  --bs-btn-hover-bg: #ffe3b9;
+  --bs-btn-hover-border-color: #ffe3b9;
+}
+.shop-hero .display-3 {
+  font-size: clamp(2.4rem, 4vw, 4.25rem);
+  line-height: 1.06;
+  letter-spacing: -.03em;
+}
+.shop-hero img {
+  border-radius: 16px;
+  border: 1px solid #ffffff50;
+}
+.card img {
+  width: calc(100% - 16px);
+  margin: 8px;
+  border-radius: 12px;
+}
+.card:hover {
+  border-color: #b7c0d0;
+}
+.btn { border-radius: 10px; }
